@@ -40,3 +40,4 @@
 29. **Race conditions**: baja.
 30. **Web cache deception**: baja.
 31. **Web LLM attacks**: muy baja.
+32. **MCP server vulnerabilities**: muy baja. Es un tema nuevo y conviene hacerlo después de Web LLM attacks.
